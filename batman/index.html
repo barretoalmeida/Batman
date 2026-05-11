@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batman</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <header class="header-page">
+        <div class="container header-container">
+            <h1>Batman 🦇</h1>
+            <nav>
+                <ul class="herder-menu">
+                    <li><a href="index.html" class="Item-menu">Home</a></li>
+                    <li><a href="#loja" class="Item-menu">Loja</a></li>
+                    <li><a href="suporte.html" class="Item-menu">Suporte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="container">
+            <h2>O <span style="color: var(--cinza);"> Cavaleiro</span> das Trevas de Gotham</h2>
+            <p>Bem-vindo ao universo do Batman! Aqui você encontra curiosidades, histórias, vilões icônicos, filmes, HQs
+                e tudo sobre o lendário Cavaleiro das Trevas.</p>
+        </div>
+        <video class="video" autoplay muted loop playsinline>
+            <source src="videos/city.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <section class="games" id="loja">
+        <div class="container">
+            <h2 style="margin-bottom: 30px;"> Jogos do Batman</h2>
+            <div class="grid-cards ">
+                <a href="#" class="card">
+                    <img class="image" src="img/legoo.png" alt="Batman Lego">
+                    <div class="card-game-info">
+                        <h3>lego batman legacy of the dark knight </h3>
+                        <p>é um jogo inspirado no universo do Batman, misturando ação, aventura e humor no estilo LEGO.
+                            O jogador controla Batman e outros heróis para enfrentar vilões famosos de Gotham em fases
+                            cheias de combate, exploração e quebra-cabeças.</p>
+                    </div>
+                </a>
+                <a href="#" class="card">
+                    <img src="img/batmann.png" alt="Batman">
+                    <div class="card-game-info">
+                        <h3>Batman: Arkham Knight</h3>
+                        <p>é um jogo de ação e aventura onde o Batman enfrenta o Espantalho e o misterioso Arkham Knight
+                            para salvar Gotham City. O jogo destaca combate, exploração em mundo aberto e o uso do
+                            Batmóvel.</p>
+                    </div>
+                </a>
+                <a href="#" class="card">
+                    <img src="img/capainjustice.png" alt="Batman Lego">
+                    <div class="card-game-info">
+                        <h3>Injustice: Gods Among Us </h3>
+                        <p>é um jogo de luta da DC onde heróis e vilões, como Batman e Superman, batalham em um universo
+                            alternativo cheio de conflitos e poderes. O jogo mistura combates intensos com uma história
+                            cinematográfica.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+    <section class="newslatter">
+        <div class="container" style="text-align: center; padding: 80px 0;">
+            <h2>Fique dentro das Novidades</h2>
+            <form class="newslatter-form" id="form-newslatter">
+                <input type="email" id="email-input" placeholder="Seu email" required>
+                <button type="submit">Inscrever-se</button>
+            </form>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container" style="display: flex; justify-content: space-around; padding: 60px; border-top: 1px solid #30363d;">
+            <div class="footer-brand">
+                <h2>Site do batman</h2>
+                <p>Gotham City nunca dorme.</p>
+            </div>
+            <div class="footer-social">
+                <h4>Redes sociais</h4>
+                <p><i class="bi bi-instagram"></i> <i class="bi bi-github"></i></p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
